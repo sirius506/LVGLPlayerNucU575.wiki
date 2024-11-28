@@ -1,0 +1,40 @@
+# Application Select screen
+![select_screen](https://github.com/user-attachments/assets/f4b2d042-1b5c-420f-8219-2e2b0eccfac1)
+
+# Doom Player
+![DoomPlayerStart](https://github.com/user-attachments/assets/fbc68a92-5db6-420b-83eb-81d23e44db99)
+
+![DoomPlayerMenu](https://github.com/user-attachments/assets/7ce2ef10-5a91-48d1-a33a-d13c271e0287)
+
+![DoomPlayerMusic](https://github.com/user-attachments/assets/64c4d27d-d4fb-4f43-9cf0-52608cd5dbc8)
+
+![DoomPlayerMusicList](https://github.com/user-attachments/assets/917bc980-2c25-4f2e-9df4-a139eee3e552)
+
+![DoomPlayerSound](https://github.com/user-attachments/assets/77bc90bd-78f0-4b23-834f-7d82ef2413ee)
+
+![DoomPlayerSound2](https://github.com/user-attachments/assets/954a6755-f1ca-4b24-9e30-c74d24c1a106)
+
+![DoomPlayerSound3](https://github.com/user-attachments/assets/c1a4c0a3-e95a-4f78-9d41-d8c3709582e7)
+
+# Bluetooth Player
+![BTPlayer1](https://github.com/user-attachments/assets/a0663820-5dd8-48bc-ba4c-9e0037a6d7d8)
+
+![BTPlayer2](https://github.com/user-attachments/assets/23dcb86b-c939-4536-abaa-0109dea3ef62)
+
+# Oscilloscope Music 
+![OscCore2](https://github.com/user-attachments/assets/bf867100-0e9a-4036-8a14-bad15a9174f5)
+
+![OscCore3](https://github.com/user-attachments/assets/20ee7a28-dc10-43ab-a09e-eafb821838f7)
+![OscCore5](https://github.com/user-attachments/assets/b9fbd95b-1320-4528-976e-b0973c33d476)
+
+![OscFunction2](https://github.com/user-attachments/assets/eb4fbffb-53fc-4739-96db-92271637e641)
+![OscFunction3](https://github.com/user-attachments/assets/ed0e3b06-f57a-4f11-9224-c3ab04a117b3)
+
+![OscFunction4](https://github.com/user-attachments/assets/6a94c06f-ea43-49fb-a7c9-64167109fc55)
+![OscFunction6](https://github.com/user-attachments/assets/6e48bbb2-19b7-4b59-9eae-e977542a0b0b)
+
+![OscMusicList](https://github.com/user-attachments/assets/f3f0fb78-b9d2-4234-993b-7b68d92e2364)
+
+# Setup screen
+![setup_hid](https://github.com/user-attachments/assets/ada6eb5d-cf48-48a1-89ff-429a8a88010d)
+
