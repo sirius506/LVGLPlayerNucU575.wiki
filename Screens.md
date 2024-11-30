@@ -16,6 +16,10 @@
 
 ![DoomPlayerSound3](https://github.com/user-attachments/assets/c1a4c0a3-e95a-4f78-9d41-d8c3709582e7)
 
+![DoomPlayerGame1](https://github.com/user-attachments/assets/35791cc3-d0b3-4a01-bd18-f9dfeedd7269)
+
+![DoomPlayerGame2](https://github.com/user-attachments/assets/4dcf60e3-f8c0-452a-b048-6c33286816d8)
+
 # Bluetooth Player
 ![BTPlayer1](https://github.com/user-attachments/assets/a0663820-5dd8-48bc-ba4c-9e0037a6d7d8)
 
