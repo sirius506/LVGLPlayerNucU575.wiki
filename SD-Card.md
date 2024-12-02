@@ -3,9 +3,12 @@ Before you run LVGLPlayer, you need to prepare a SD card with necessary files in
 # Minimum necessary files
 Minimum necessary files are available as [sdcard.zip](https://github.com/sirius506/LVGLPlayerNucU575/blob/main/sdcard.zip), please unzip this file on the SD card. You'll find following directories and files.
 
-<img width="626" alt="sdcard_contents" src="https://github.com/user-attachments/assets/c4f0b9bd-0a3a-4fc3-a4a9-0d3b15fe814c">
+<img width="634" alt="sdcard_list" src="https://github.com/user-attachments/assets/61a4b412-069f-41fe-a499-b373e048c16b">
 
-Although these files allows you to bring 'Application select screen', you need to install more files to run applications.
+AlbumFont.ttf is used in 'Bluetooth Player' application to display music title and artist name. This file is downloaded from Google font collection and its original name is 'NotoSansJP-Regular.ttf'.
+You can use your favorite TrueType font instead, but need to rename it as 'AlbumFont.ttf'.
+
+Although above listed files allows you to bring 'Application select screen', you need to install more files to run applications.
 
 # Doom WAD file
 To run Doom Player application, you need to have at lease one [WAD file](https://doomwiki.org/wiki/WAD).
@@ -28,11 +31,12 @@ Currently, DoomPlayer supports following WAD files.
 To run Doom Music player and game, you need to download and install [Roland SC-55 Music Packs](http://sc55.duke4.net) under doom1-music, doom2-music and tnt-music directory. Please be sure to download FLAC format packs.
 Please refer below three list images to see complete list of necessary files under each directory.
 
-<img width="626" alt="doom1_mlist" src="https://github.com/user-attachments/assets/771b4a80-cd0a-432f-b41c-863afa2db886">
+<img width="627" alt="doom1-mlist" src="https://github.com/user-attachments/assets/ab6e057c-48f5-42f0-a9d7-eaba63e45407">
 
-<img width="619" alt="doom2_mlist" src="https://github.com/user-attachments/assets/61ed04b7-e14e-4267-adca-e79528b3f503">
+<img width="627" alt="doom2-mlist" src="https://github.com/user-attachments/assets/6b0756e3-57d2-4fe6-8918-e984e5640214">
 
-<img width="619" alt="tnt_mlist" src="https://github.com/user-attachments/assets/6a2f2b20-f942-413e-8958-76d49fd71bcb">
+<img width="627" alt="tnt-mlist" src="https://github.com/user-attachments/assets/1ecacf6c-3123-4252-a110-a646d6aba55a">
+
 
 # Oscilloscope Music files
 To run 'Oscilloscope Music' application, you need to have its album music files. Currently, [Osilloscope Music 2016](https://oscilloscopemusic.com/watch/oscilloscope_music) and [N-Spheres 2024](https://oscilloscopemusic.com/watch/n-spheres) albums are supported and those files should be located under OscMusic and N-Spheres directories, respectively.
