@@ -21,9 +21,15 @@
 ![DoomPlayerGame2](https://github.com/user-attachments/assets/4dcf60e3-f8c0-452a-b048-6c33286816d8)
 
 # Bluetooth Player
-![BTPlayer1](https://github.com/user-attachments/assets/a0663820-5dd8-48bc-ba4c-9e0037a6d7d8)
 
-![BTPlayer2](https://github.com/user-attachments/assets/23dcb86b-c939-4536-abaa-0109dea3ef62)
+![BTPlayer1](https://github.com/user-attachments/assets/b45738d5-499d-4aff-a413-709c0202c1bc)
+
+![BTPlayer2](https://github.com/user-attachments/assets/ae95c2f5-6abc-4b92-bd03-7352f2e349f0)
+
+![BTPlayer3](https://github.com/user-attachments/assets/2fd5801a-1d46-4f57-b24a-3672abf9cb6a)
+
+![BTPlayer4](https://github.com/user-attachments/assets/bf1e3302-f77a-4572-84bb-89dedaf43579)
+
 
 # Oscilloscope Music 
 ![OscCore2](https://github.com/user-attachments/assets/bf867100-0e9a-4036-8a14-bad15a9174f5)
