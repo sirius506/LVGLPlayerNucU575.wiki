@@ -1,0 +1,1 @@
+When LVGLPlayer is started at first time, nothing is written on the QSPI Flash and you'll find below screen.
