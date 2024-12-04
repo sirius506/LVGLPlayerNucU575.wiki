@@ -1,6 +1,18 @@
 # Application Select screen
 ![select_screen](https://github.com/user-attachments/assets/f4b2d042-1b5c-420f-8219-2e2b0eccfac1)
 
+# Initial Flash Copy
+![IMG241204152211](https://github.com/user-attachments/assets/767c4f8b-9f57-4889-9d52-2758b5aad497)
+
+![IMG241204152254](https://github.com/user-attachments/assets/acdc3d0c-ec45-44f8-b909-73a3ce13bb4a)
+
+![IMG241204152407](https://github.com/user-attachments/assets/6349d07d-2aa4-46bc-9e57-16a585abbcb0)
+
+![IMG241204152415](https://github.com/user-attachments/assets/7b88ed54-c125-48c6-8919-352d846c359c)
+
+![IMG241204152420](https://github.com/user-attachments/assets/ce925465-8b4b-4546-a8ad-1cee9da7b046)
+
+
 # Doom Player
 ![DoomPlayerStart](https://github.com/user-attachments/assets/fbc68a92-5db6-420b-83eb-81d23e44db99)
 
