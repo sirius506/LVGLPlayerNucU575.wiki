@@ -8,7 +8,17 @@ Press orange WAD file button to start copy operation from SD card to QSPI Flash.
 
 ![IMG241204152254](https://github.com/user-attachments/assets/acdc3d0c-ec45-44f8-b909-73a3ce13bb4a)
 
-Then, you'll see confirmation message box. Press 'Yes' button to continue. It will first start Flash erase operation. After the erase, copy file operation will start. Last two files are always AlbumFont.ttf and your selected WAD file. These files are large and it will take some time to copy.
+Then, you'll see confirmation message box. Press 'Yes' button to continue. It will first start Flash erase operation.
+
+![IMG241205162547](https://github.com/user-attachments/assets/843cc57f-52af-4ba7-8ced-e43ad9fed62c)
+
+After the erase, copy file operation will start. Last two files are always AlbumFont.ttf and your selected WAD file. These files are large and it will take some time to copy.
+
+![IMG241205162614](https://github.com/user-attachments/assets/fadaaa05-310d-4632-984e-f88a50190375)
+
+
+![IMG241205162623](https://github.com/user-attachments/assets/3287c112-0584-4359-b4a7-f8e280829f00)
+
 
 ![IMG241204152407](https://github.com/user-attachments/assets/6349d07d-2aa4-46bc-9e57-16a585abbcb0)
 
@@ -18,6 +28,6 @@ When all files are copied onto the QSPI Flash, reboot prompt will appear. Press 
 
 Application select screen comes up again, Press 'Doom Player'.
 
-![IMG241204152420](https://github.com/user-attachments/assets/ce925465-8b4b-4546-a8ad-1cee9da7b046)
+![IMG241205162641](https://github.com/user-attachments/assets/dc7a2fac-b80e-4b24-bbdd-de2bed1763e6)
 
 Now, you can see that SPI Flash verification finished successfully and 'DOOM Shareware' is shown as green button to start further operation. If you have multiple WAD files on the SD card, files not copied to Flash are displayed as orange button.
