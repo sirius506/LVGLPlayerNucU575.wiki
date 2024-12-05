@@ -12,12 +12,17 @@ In this page, various screenshot images are listed. You can take these screensho
 
 ![IMG241204152254](https://github.com/user-attachments/assets/acdc3d0c-ec45-44f8-b909-73a3ce13bb4a)
 
+![IMG241205162547](https://github.com/user-attachments/assets/843cc57f-52af-4ba7-8ced-e43ad9fed62c)
+
+![IMG241205162614](https://github.com/user-attachments/assets/fadaaa05-310d-4632-984e-f88a50190375)
+
+![IMG241205162623](https://github.com/user-attachments/assets/3287c112-0584-4359-b4a7-f8e280829f00)
+
 ![IMG241204152407](https://github.com/user-attachments/assets/6349d07d-2aa4-46bc-9e57-16a585abbcb0)
 
 ![IMG241204152415](https://github.com/user-attachments/assets/7b88ed54-c125-48c6-8919-352d846c359c)
 
-![IMG241204152420](https://github.com/user-attachments/assets/ce925465-8b4b-4546-a8ad-1cee9da7b046)
-
+![IMG241205162641](https://github.com/user-attachments/assets/dc7a2fac-b80e-4b24-bbdd-de2bed1763e6)
 
 # Doom Player
 ![DoomPlayerStart](https://github.com/user-attachments/assets/fbc68a92-5db6-420b-83eb-81d23e44db99)
