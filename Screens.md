@@ -1,3 +1,9 @@
+In this page, various screenshot images are listed. You can take these screenshots by pressing a blue 'USER button' on the Nucleo-U575ZI board. Image files are stored under 'Screen' directory on the SD card. Because image files are stored in RAW RGB565 format, it is not visible under normal OS environment. You can use [imagemagick tool](https://imagemagick.org/script/index.php) to convert to JPEG format.
+
+```
+% magick -size 480x320 -depth 8 IMG241204152407.rgb IMG241204152407.jpg
+```
+
 # Application Select screen
 ![select_screen](https://github.com/user-attachments/assets/f4b2d042-1b5c-420f-8219-2e2b0eccfac1)
 
