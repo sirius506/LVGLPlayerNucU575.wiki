@@ -5,6 +5,8 @@ In this page, various screenshot images are listed. You can take these screensho
 ```
 
 # Application Select screen
+When you start LVGLPlayer, it verifies contents of SD card and shows error message if there is missing file on the SD card. When verification has finished, below application select screen will appear on the LCD.
+
 ![select_screen](https://github.com/user-attachments/assets/f4b2d042-1b5c-420f-8219-2e2b0eccfac1)
 
 # Initial Flash Copy
