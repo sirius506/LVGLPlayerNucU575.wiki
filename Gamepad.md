@@ -17,8 +17,39 @@ To connect gamepad, at first, you need to pair it with LVGLPlayer.
 
 4. Swipe LCD screen upward to restore previous screen.
 
-To start paring mode:
+To start paring mode on GamePad:
 
 - DualSense and DualShock4, keep press `Share+PS` button for threes seconds.
 - For 8BitDuo Zero2, you need to use MacOS mode. Press `A+start` to power-on. Then, press `select` for three seconds to enter pairing mode.
 
+## LVGL Key mapping
+
+
+| DualSense<br>DualShock4 | 8BitDo Zero 2 | LVGL Key |
+| ------ | -------- |-------|
+| Up | UP | LV_KEY_UP |
+| Down | Down | LV_KEY_DOWN |
+| Left | Left | LV_KEY_PREV |
+| Right | Right | LV_KEY_NEXT |
+| Circle | A | LV_KEY_ENTER |
+| Square | Y | LV_KEY_ENTER |
+| Cross | B | LV_KEY_DEL |
+| L1 | L | LV_KEY_LEFT |
+| R1 | R | LV_KEY_RIGHT |
+
+## DOOM Key mapping
+
+| DualSense<br>DualShock4 | 8BitDo Zero 2 | Function |
+| ------ | -------- | --- |
+| Up | Up | Move forward |
+| Down | Down | Move backward |
+| Left | Left | Turn left |
+| Right | Right | Turn right |
+| Square | Y | Fire |
+| Circle | A | Use |
+| L1 | L | Prev weapon |
+| R1 | R | Next weapon |
+| L2 | N/A | Strafe left |
+| R2 | N/A | Strafe right |
+| PS | +start | Menu on/off |
+| Create | -select | Map on/off |
