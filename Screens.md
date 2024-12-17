@@ -45,6 +45,11 @@ When you start LVGLPlayer, it verifies contents of SD card and shows error messa
 
 ![DoomPlayerGame2](https://github.com/user-attachments/assets/4dcf60e3-f8c0-452a-b048-6c33286816d8)
 
+![doom_small](https://github.com/user-attachments/assets/89af701a-7601-403e-8a4b-07e58540d4ff)
+
+![doom_cheat](https://github.com/user-attachments/assets/338aee16-52bb-43d7-bdb6-4229785b9fa0)
+
+
 # Bluetooth Player
 
 ![BTPlayer1](https://github.com/user-attachments/assets/b45738d5-499d-4aff-a413-709c0202c1bc)
