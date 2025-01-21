@@ -1,8 +1,4 @@
-In this page, various screenshot images are listed. You can take these screenshots by pressing a blue 'USER button' on the Nucleo-U575ZI board. Image files are stored under 'Screen' directory on the SD card. Because image files are stored in RAW RGB565 format, it is not visible under normal OS environment. You can use [imagemagick tool](https://imagemagick.org/script/index.php) to convert to JPEG format.
-
-```
-% magick -size 480x320 -depth 8 IMG241204152407.rgb IMG241204152407.jpg
-```
+In this page, various screenshot images are listed. You can take these screenshots by pressing a blue 'USER button' on the Nucleo-U575ZI board. Image files are stored as .BMP format files under 'Screen' directory on the SD card.
 
 # Application Select screen
 When you start LVGLPlayer, it verifies contents of SD card and shows error message if there is missing file on the SD card. When verification has finished, below application select screen will appear on the LCD.
