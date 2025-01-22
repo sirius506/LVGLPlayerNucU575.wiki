@@ -47,15 +47,11 @@ When you start LVGLPlayer, it verifies contents of SD card and shows error messa
 
 
 # Bluetooth Player
+![IMG240122134504](https://github.com/user-attachments/assets/b1bf8205-1930-4cf9-be88-4e7d4c5a33e7)
 
-![BTPlayer1](https://github.com/user-attachments/assets/b45738d5-499d-4aff-a413-709c0202c1bc)
+![IMG240122093558](https://github.com/user-attachments/assets/ea9c3550-ccec-4fbd-b9d5-01e10dbf74c1)
 
-![BTPlayer2](https://github.com/user-attachments/assets/ae95c2f5-6abc-4b92-bd03-7352f2e349f0)
-
-![BTPlayer3](https://github.com/user-attachments/assets/2fd5801a-1d46-4f57-b24a-3672abf9cb6a)
-
-![BTPlayer4](https://github.com/user-attachments/assets/bf1e3302-f77a-4572-84bb-89dedaf43579)
-
+![IMG240122140244](https://github.com/user-attachments/assets/034bd091-fd5c-472d-9acb-d32da9b01438)
 
 # Oscilloscope Music 
 ![OscCore2](https://github.com/user-attachments/assets/bf867100-0e9a-4036-8a14-bad15a9174f5)
@@ -74,3 +70,4 @@ When you start LVGLPlayer, it verifies contents of SD card and shows error messa
 # Setup screen
 ![setup_hid](https://github.com/user-attachments/assets/ada6eb5d-cf48-48a1-89ff-429a8a88010d)
 
+![IMG240122140138](https://github.com/user-attachments/assets/9414f4ce-30ac-4190-a26e-39f944d1f1b1)
